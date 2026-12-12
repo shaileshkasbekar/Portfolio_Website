@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Shailesh Kasbekar | Software Developer</title>
-  <meta name="description" content="Portfolio of Shailesh Aniruddha Kasbekar, B.Tech Information Technology student at SGGS Nanded, building C++ database internals and AI-powered web applications.">
+  <meta name="description" content="Portfolio of Shailesh Aniruddha Kasbekar, B.Tech Information Technology student at SGGS Nanded, building multi-agent AI systems, C++ database internals and AI-powered web applications.">
   <meta name="author" content="Shailesh Aniruddha Kasbekar">
   <meta name="theme-color" content="#0a0d14">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Shailesh Kasbekar | Software Developer">
-  <meta property="og:description" content="B.Tech IT student building a relational database engine in C++17 and an AI-powered ATS Resume Analyzer.">
+  <meta property="og:description" content="B.Tech IT student building ResearchPilot (a multi-agent AI research agent), a relational database engine in C++17 and an AI-powered ATS Resume Analyzer.">
 
   <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
   <script>document.documentElement.classList.add("js");</script>
@@ -23,6 +23,7 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
   <!-- ============ NAVBAR ============ -->
   <header class="navbar" id="navbar">
@@ -56,6 +57,7 @@
     <!-- ============ HERO ============ -->
     <section class="hero" id="home">
       <div class="hero-bg" aria-hidden="true">
+        <canvas class="hero-canvas" id="heroCanvas"></canvas>
         <div class="glow glow-1"></div>
         <div class="glow glow-2"></div>
         <div class="grid-overlay"></div>
@@ -70,9 +72,13 @@
           <p class="hero-role reveal">
             B.Tech Information Technology student &middot; SGGS, Nanded
           </p>
+          <p class="hero-typed reveal">
+            <span class="typed-prefix">I build</span>
+            <span class="typed-text" id="typedText" data-words='["multi-agent AI systems","database engines in C++","backend APIs","full-stack web apps"]'>multi-agent AI systems</span><span class="typed-caret" aria-hidden="true"></span>
+          </p>
           <p class="hero-tagline reveal">
-            I build software from the ground up, from <strong>B+ tree indexes in C++</strong>
-            to <strong>AI-powered web applications</strong> in Python and Flask.
+            From <strong>B+ tree indexes in C++</strong> to <strong>multi-agent AI research pipelines</strong>
+            with LangGraph and FastAPI, I like building software from the ground up.
           </p>
 
           <div class="hero-actions reveal">
@@ -97,35 +103,36 @@
 
         <!-- Terminal card -->
         <div class="hero-visual reveal" aria-hidden="true">
-          <div class="terminal">
+          <div class="terminal" id="terminal">
             <div class="terminal-bar">
               <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
               <span class="terminal-title">minidb&gt; shailesh</span>
             </div>
-            <pre class="terminal-body"><code><span class="t-prompt">minidb&gt;</span> <span class="t-kw">SELECT</span> focus, stack
+            <pre class="terminal-body"><code><span class="tl-in"><span class="t-prompt">minidb&gt;</span> <span class="t-kw">SELECT</span> focus, stack
    <span class="t-kw">FROM</span> developer
-   <span class="t-kw">WHERE</span> name = <span class="t-str">'Shailesh'</span>;
+   <span class="t-kw">WHERE</span> name = <span class="t-str">'Shailesh'</span>;</span>
 
-<span class="t-dim">+-------------------+-------------------------+</span>
-<span class="t-dim">|</span> <span class="t-col">focus</span>             <span class="t-dim">|</span> <span class="t-col">stack</span>                   <span class="t-dim">|</span>
-<span class="t-dim">+-------------------+-------------------------+</span>
-<span class="t-dim">|</span> Systems           <span class="t-dim">|</span> C++17, CMake, B+ Trees  <span class="t-dim">|</span>
-<span class="t-dim">|</span> Backend           <span class="t-dim">|</span> Python, Flask, REST     <span class="t-dim">|</span>
-<span class="t-dim">|</span> Databases         <span class="t-dim">|</span> MySQL, MongoDB          <span class="t-dim">|</span>
-<span class="t-dim">|</span> AI / NLP          <span class="t-dim">|</span> Groq API, spaCy         <span class="t-dim">|</span>
-<span class="t-dim">+-------------------+-------------------------+</span>
-<span class="t-ok">4 rows</span> <span class="t-dim">(index scan)</span>
-<span class="t-prompt">minidb&gt;</span> <span class="cursor"></span></code></pre>
+<span class="tl-out"><span class="t-dim">+-------------------+-------------------------+</span></span>
+<span class="tl-out"><span class="t-dim">|</span> <span class="t-col">focus</span>             <span class="t-dim">|</span> <span class="t-col">stack</span>                   <span class="t-dim">|</span></span>
+<span class="tl-out"><span class="t-dim">+-------------------+-------------------------+</span></span>
+<span class="tl-out"><span class="t-dim">|</span> AI / Agents       <span class="t-dim">|</span> LangGraph, Groq, RAG    <span class="t-dim">|</span></span>
+<span class="tl-out"><span class="t-dim">|</span> Systems           <span class="t-dim">|</span> C++17, CMake, B+ Trees  <span class="t-dim">|</span></span>
+<span class="tl-out"><span class="t-dim">|</span> Backend           <span class="t-dim">|</span> Python, FastAPI, Flask  <span class="t-dim">|</span></span>
+<span class="tl-out"><span class="t-dim">|</span> Frontend          <span class="t-dim">|</span> React, Tailwind, JS     <span class="t-dim">|</span></span>
+<span class="tl-out"><span class="t-dim">|</span> Databases         <span class="t-dim">|</span> MySQL, MongoDB, ChromaDB<span class="t-dim">|</span></span>
+<span class="tl-out"><span class="t-dim">+-------------------+-------------------------+</span></span>
+<span class="tl-out"><span class="t-ok">5 rows</span> <span class="t-dim">(index scan)</span></span>
+<span class="tl-out"><span class="t-prompt">minidb&gt;</span> <span class="cursor"></span></span></code></pre>
           </div>
         </div>
       </div>
 
       <div class="container">
         <ul class="stats reveal">
-          <li><span class="stat-num">~2,000&times;</span><span class="stat-label">faster indexed lookups vs. full scans (100K rows)</span></li>
-          <li><span class="stat-num">58</span><span class="stat-label">unit &amp; integration tests in MiniDBMS</span></li>
-          <li><span class="stat-num">300+</span><span class="stat-label">DSA problems solved</span></li>
-          <li><span class="stat-num">2</span><span class="stat-label">end-to-end projects: systems &amp; AI</span></li>
+          <li class="spotlight"><span class="stat-num" data-count="6">6</span><span class="stat-label">AI agents orchestrated with LangGraph in ResearchPilot</span></li>
+          <li class="spotlight"><span class="stat-num" data-count="2000" data-prefix="~" data-suffix="&times;">~2,000&times;</span><span class="stat-label">faster indexed lookups vs. full scans (100K rows)</span></li>
+          <li class="spotlight"><span class="stat-num" data-count="58">58</span><span class="stat-label">unit &amp; integration tests in MiniDBMS</span></li>
+          <li class="spotlight"><span class="stat-num" data-count="300" data-suffix="+">300+</span><span class="stat-label">DSA problems solved</span></li>
         </ul>
       </div>
     </section>
@@ -148,9 +155,14 @@
             </p>
             <p>
               I'm skilled in data structures, database fundamentals, and backend development, and I build
-              practical software using <strong>Python, Flask, and MySQL</strong>. My largest project is a relational
-              database engine written from scratch in C++17, with an SQL parser, a query planner, B+ tree indexes
+              practical software using <strong>Python, Flask, and MySQL</strong>. I've written a relational
+              database engine from scratch in C++17, with an SQL parser, a query planner, B+ tree indexes
               and a buffer cache.
+            </p>
+            <p>
+              My latest project, <strong>ResearchPilot</strong>, is a multi-agent AI research system built on
+              <strong>LangGraph, FastAPI and React</strong>. It turns a question into a cited report, and every claim
+              is checked against sources it actually retrieved.
             </p>
             <p>
               I'm looking for software development roles in <strong>backend</strong>,
@@ -170,7 +182,7 @@
               <div class="info-icon"><i class="fa-solid fa-microchip" aria-hidden="true"></i></div>
               <div>
                 <h3>Technical Interests</h3>
-                <p>Database internals, systems programming, backend services and applied NLP</p>
+                <p>Multi-agent AI systems, database internals, systems programming and backend services</p>
               </div>
             </article>
             <article class="info-card reveal">
@@ -205,36 +217,38 @@
           <article class="skill-card reveal">
             <div class="skill-head"><i class="fa-solid fa-palette" aria-hidden="true"></i><h3>Frontend</h3></div>
             <ul class="chips">
-              <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Bootstrap</li><li>Jinja2</li>
+              <li>React</li><li>Tailwind CSS</li><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Bootstrap</li><li>Jinja2</li>
             </ul>
           </article>
 
           <article class="skill-card reveal">
             <div class="skill-head"><i class="fa-solid fa-server" aria-hidden="true"></i><h3>Backend</h3></div>
             <ul class="chips">
-              <li>Python</li><li>Flask</li><li>REST APIs</li><li>C++ HTTP/JSON API</li>
+              <li>Python</li><li>FastAPI</li><li>Flask</li><li>REST APIs</li><li>SQLAlchemy</li>
+              <li>Celery</li><li>JWT Auth</li><li>C++ HTTP/JSON API</li>
             </ul>
           </article>
 
           <article class="skill-card reveal">
             <div class="skill-head"><i class="fa-solid fa-database" aria-hidden="true"></i><h3>Databases &amp; Systems</h3></div>
             <ul class="chips">
-              <li>MySQL</li><li>MongoDB</li><li>DBMS Internals</li><li>SQL Parsing</li>
+              <li>MySQL</li><li>MongoDB</li><li>Redis</li><li>ChromaDB</li><li>DBMS Internals</li><li>SQL Parsing</li>
               <li>Query Planning</li><li>B+ Trees</li><li>Buffer Management</li>
             </ul>
           </article>
 
           <article class="skill-card reveal">
-            <div class="skill-head"><i class="fa-solid fa-brain" aria-hidden="true"></i><h3>AI / ML &amp; NLP</h3></div>
+            <div class="skill-head"><i class="fa-solid fa-brain" aria-hidden="true"></i><h3>AI Agents, ML &amp; NLP</h3></div>
             <ul class="chips">
-              <li>Groq API</li><li>spaCy</li><li>scikit-learn</li><li>PyMuPDF</li>
+              <li>LangGraph</li><li>LangChain</li><li>RAG</li><li>Groq API</li>
+              <li>spaCy</li><li>scikit-learn</li><li>PyMuPDF</li>
             </ul>
           </article>
 
           <article class="skill-card reveal">
             <div class="skill-head"><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i><h3>Developer Tools</h3></div>
             <ul class="chips">
-              <li>Git</li><li>GitHub</li><li>VS Code</li><li>CMake</li><li>AWS (Basics)</li>
+              <li>Git</li><li>GitHub</li><li>Docker</li><li>VS Code</li><li>CMake</li><li>AWS (Basics)</li>
             </ul>
           </article>
 
@@ -255,11 +269,76 @@
         <div class="section-head reveal">
           <span class="section-kicker">03. Projects</span>
           <h2 class="section-title">Featured Projects</h2>
-          <p class="section-sub">Two end-to-end builds: one in AI-powered web development, one in database internals.</p>
+          <p class="section-sub">Three end-to-end builds across multi-agent AI, full-stack web development and database internals.</p>
         </div>
 
+        <!-- ResearchPilot -->
+        <article class="project project-flagship reveal">
+          <div class="project-main">
+            <div class="project-top">
+              <span class="badge badge-new"><i class="fa-solid fa-bolt" aria-hidden="true"></i> Latest</span>
+              <span class="badge badge-featured"><i class="fa-solid fa-star" aria-hidden="true"></i> Featured</span>
+              <span class="badge">Multi-Agent AI &middot; Full-Stack</span>
+            </div>
+            <h3 class="project-title">ResearchPilot: Autonomous AI Research Agent</h3>
+            <p class="project-desc">
+              Turns a research question into a cited report. Six AI agents plan the research, search the web, extract
+              claims, check each claim against other sources, analyse agreements and contradictions, and write a report
+              with clickable citations, downloadable as PDF or Markdown. Every claim is linked to a passage that was
+              actually retrieved, or it is clearly marked unverified. The model's confidence is never treated as evidence.
+            </p>
+
+            <ul class="mini-stats" aria-label="Project in numbers">
+              <li><strong data-count="6">6</strong><span>AI agents</span></li>
+              <li><strong data-count="9">9</strong><span>graph nodes</span></li>
+              <li><strong data-count="27">27</strong><span>offline tests</span></li>
+              <li><strong data-count="3">3</strong><span>depth presets</span></li>
+            </ul>
+
+            <ul class="feature-list">
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>LangGraph orchestration:</strong> 6 agents across 9 nodes sharing one state, with conditional loops for query refinement and gap search, each capped by a depth preset so every run finishes</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>Evidence-based verification:</strong> every claim needs a verbatim quote that is checked against the source. ChromaDB retrieves passages from other sources, the LLM only labels them, and code decides whether a claim is supported, contradicted or unverified.</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>No fabricated citations:</strong> a validator checks every <code>[n]</code>, the reference list is built from collected sources rather than LLM text, and uncited paragraphs are flagged</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>Prompt-injection defences:</strong> web text is sanitized and marked as untrusted, and every output is checked against a schema and an ID whitelist</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>Human in the loop:</strong> optional plan approval that survives server restarts. Runs execute in the background (thread pool or Celery + Redis) with live progress, cancellation and resumable state.</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>Full stack:</strong> a React + Tailwind dashboard, FastAPI REST API with JWT auth, versioned reports, daily usage limits, and Docker Compose with MySQL, Redis, Celery and nginx</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>Tested and measured:</strong> 27 offline tests with a fake LLM and fake search, plus an evaluation harness for verification accuracy, citation correctness and contradiction precision and recall</li>
+            </ul>
+
+            <ul class="tech-tags" aria-label="Technologies used">
+              <li>Python</li><li>FastAPI</li><li>LangGraph</li><li>LangChain</li><li>Groq (gpt-oss)</li>
+              <li>ChromaDB</li><li>Tavily</li><li>Trafilatura</li><li>MySQL</li><li>SQLAlchemy</li>
+              <li>Celery</li><li>Redis</li><li>React</li><li>Tailwind CSS</li><li>Docker</li><li>ReportLab</li><li>JWT</li>
+            </ul>
+
+            <div class="project-links">
+              <a data-link="researchpilotRepo" hidden class="btn btn-sm btn-outline" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub
+              </a>
+            </div>
+          </div>
+
+          <div class="project-visual" aria-hidden="true">
+            <p class="visual-label"><span class="live-dot"></span> LangGraph workflow</p>
+            <ol class="pipeline">
+              <li><i class="fa-solid fa-sitemap"></i><span>Research Planner</span><small>sub-questions · human approval</small></li>
+              <li><i class="fa-solid fa-magnifying-glass"></i><span>Web Research</span><small>Tavily / DuckDuckGo · ↺ refine queries</small></li>
+              <li><i class="fa-solid fa-quote-left"></i><span>Information Extraction</span><small>claims with verbatim quotes</small></li>
+              <li><i class="fa-solid fa-shield-halved"></i><span>Fact Verification</span><small>ChromaDB RAG · ↺ gap search</small></li>
+              <li><i class="fa-solid fa-scale-balanced"></i><span>Research Analyst</span><small>agreements · contradictions</small></li>
+              <li><i class="fa-solid fa-file-lines"></i><span>Report Generation</span><small>cited · validated · PDF / MD</small></li>
+            </ol>
+            <ul class="verdicts">
+              <li><span class="v-dot v-sup"></span>Supported</li>
+              <li><span class="v-dot v-part"></span>Partially supported</li>
+              <li><span class="v-dot v-con"></span>Contradicted</li>
+              <li><span class="v-dot v-unv"></span>Unverified</li>
+            </ul>
+          </div>
+        </article>
+
         <!-- ATS Resume Analyzer -->
-        <article class="project reveal">
+        <article class="project project-reverse reveal">
           <div class="project-main">
             <div class="project-top">
               <span class="badge badge-featured"><i class="fa-solid fa-star" aria-hidden="true"></i> Featured</span>
@@ -305,7 +384,7 @@
         </article>
 
         <!-- MiniDBMS -->
-        <article class="project project-reverse reveal">
+        <article class="project reveal">
           <div class="project-main">
             <div class="project-top">
               <span class="badge badge-featured"><i class="fa-solid fa-star" aria-hidden="true"></i> Featured</span>
@@ -426,8 +505,8 @@
             <div class="achieve-icon"><i class="fa-solid fa-rocket" aria-hidden="true"></i></div>
             <h3>Systems &amp; AI Projects</h3>
             <p>
-              Built software projects in two areas: C++ database internals (MiniDBMS) and AI-powered resume analysis
-              (ATS Resume Analyzer).
+              Built software projects in multi-agent AI research (ResearchPilot), C++ database internals (MiniDBMS)
+              and AI-powered resume analysis (ATS Resume Analyzer).
             </p>
           </article>
 
