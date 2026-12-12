@@ -929,6 +929,7 @@ code {
   color: transparent;
 }
 .mini-stats span { font-size: 0.75rem; color: var(--text-muted); }
+.mini-stats.mini-stats-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 
 /* Live pipelines: a step lights up in turn and the line fills */
 .pipeline::after {

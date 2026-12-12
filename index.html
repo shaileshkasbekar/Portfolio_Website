@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Shailesh Kasbekar | Software Developer</title>
-  <meta name="description" content="Portfolio of Shailesh Aniruddha Kasbekar, B.Tech Information Technology student at SGGS Nanded, building multi-agent AI systems, C++ database internals and AI-powered web applications.">
+  <meta name="description" content="Portfolio of Shailesh Aniruddha Kasbekar, B.Tech Information Technology student at SGGS Nanded, building multi-agent LLM applications, C++ database internals and full-stack web applications.">
   <meta name="author" content="Shailesh Aniruddha Kasbekar">
   <meta name="theme-color" content="#0a0d14">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Shailesh Kasbekar | Software Developer">
-  <meta property="og:description" content="B.Tech IT student building ResearchPilot (a multi-agent AI research agent), a relational database engine in C++17 and an AI-powered ATS Resume Analyzer.">
+  <meta property="og:description" content="B.Tech IT student building ResearchPilot (a multi-agent AI research agent), a relational database engine in C++17 and an Agentic AI Resume Analyzer.">
 
   <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
   <script>document.documentElement.classList.add("js");</script>
@@ -131,7 +131,7 @@
         <ul class="stats reveal">
           <li class="spotlight"><span class="stat-num" data-count="6">6</span><span class="stat-label">AI agents orchestrated with LangGraph in ResearchPilot</span></li>
           <li class="spotlight"><span class="stat-num" data-count="2000" data-prefix="~" data-suffix="&times;">~2,000&times;</span><span class="stat-label">faster indexed lookups vs. full scans (100K rows)</span></li>
-          <li class="spotlight"><span class="stat-num" data-count="58">58</span><span class="stat-label">unit &amp; integration tests in MiniDBMS</span></li>
+          <li class="spotlight"><span class="stat-num" data-count="135">135</span><span class="stat-label">C++ tests in MiniDBMS</span></li>
           <li class="spotlight"><span class="stat-num" data-count="300" data-suffix="+">300+</span><span class="stat-label">DSA problems solved</span></li>
         </ul>
       </div>
@@ -149,15 +149,14 @@
           <div class="about-text reveal">
             <p>
               I'm a final-year <strong>Information Technology</strong> student at
-              <strong>Shri Guru Gobind Singhji Institute of Engineering and Technology (SGGS)</strong>, Nanded,
-              with hands-on experience in <strong>C++ systems programming</strong> and
-              <strong>AI-powered web applications</strong>.
+              <strong>Shri Guru Gobind Singhji Institute of Engineering and Technology (SGGS)</strong>, Nanded.
+              I've built a <strong>relational database engine from scratch in C++17</strong> and
+              <strong>multi-agent LLM applications in Python</strong>.
             </p>
             <p>
-              I'm skilled in data structures, database fundamentals, and backend development, and I build
-              practical software using <strong>Python, Flask, and MySQL</strong>. I've written a relational
-              database engine from scratch in C++17, with an SQL parser, a query planner, B+ tree indexes
-              and a buffer cache.
+              I'm skilled in data structures, database internals, SQL and backend development with
+              <strong>Flask, FastAPI and MySQL</strong>. My database engine, MiniDBMS, has a cost-based query
+              planner, B+ tree indexes, and transactions with write-ahead logging and crash recovery.
             </p>
             <p>
               My latest project, <strong>ResearchPilot</strong>, is a multi-agent AI research system built on
@@ -210,7 +209,7 @@
           <article class="skill-card reveal">
             <div class="skill-head"><i class="fa-solid fa-terminal" aria-hidden="true"></i><h3>Programming Languages</h3></div>
             <ul class="chips">
-              <li>C</li><li>C++</li><li>Java</li><li>Python</li><li>JavaScript</li>
+              <li>C</li><li>C++</li><li>Java</li><li>Python</li><li>JavaScript</li><li>SQL</li>
             </ul>
           </article>
 
@@ -232,15 +231,15 @@
           <article class="skill-card reveal">
             <div class="skill-head"><i class="fa-solid fa-database" aria-hidden="true"></i><h3>Databases &amp; Systems</h3></div>
             <ul class="chips">
-              <li>MySQL</li><li>MongoDB</li><li>Redis</li><li>ChromaDB</li><li>DBMS Internals</li><li>SQL Parsing</li>
+              <li>MySQL</li><li>MongoDB</li><li>Redis</li><li>ChromaDB</li><li>DBMS Internals</li><li>Write-Ahead Logging</li><li>SQL Parsing</li>
               <li>Query Planning</li><li>B+ Trees</li><li>Buffer Management</li>
             </ul>
           </article>
 
           <article class="skill-card reveal">
-            <div class="skill-head"><i class="fa-solid fa-brain" aria-hidden="true"></i><h3>AI Agents, ML &amp; NLP</h3></div>
+            <div class="skill-head"><i class="fa-solid fa-brain" aria-hidden="true"></i><h3>AI Agents, LLMs &amp; ML</h3></div>
             <ul class="chips">
-              <li>LangGraph</li><li>LangChain</li><li>RAG</li><li>Groq API</li>
+              <li>LangGraph</li><li>LangChain</li><li>Function Calling</li><li>RAG</li><li>Groq API</li>
               <li>spaCy</li><li>scikit-learn</li><li>PyMuPDF</li>
             </ul>
           </article>
@@ -337,31 +336,37 @@
           </div>
         </article>
 
-        <!-- ATS Resume Analyzer -->
+        <!-- Agentic AI Resume Analyzer -->
         <article class="project project-reverse reveal">
           <div class="project-main">
             <div class="project-top">
               <span class="badge badge-featured"><i class="fa-solid fa-star" aria-hidden="true"></i> Featured</span>
-              <span class="badge">AI &middot; Full-Stack Web App</span>
+              <span class="badge">AI Agents &middot; Full-Stack Web App</span>
             </div>
-            <h3 class="project-title">AI-Powered ATS Resume Analyzer</h3>
+            <h3 class="project-title">Agentic AI Resume Analyzer: ATS Scoring and Career Agent</h3>
             <p class="project-desc">
-              A web application that evaluates resumes against a selected job role and job description. It returns an
-              ATS-style score, matched and missing skills, and relevant keywords. The score comes from an
-              explainable, weighted rule-based engine combined with a Groq-powered AI review.
+              A Flask and MySQL web app that scores resumes (parsed with PyMuPDF) against job roles or a pasted job
+              description. It shows matched and missing skills, keyword evidence and an explainable score, and a
+              LangGraph career agent coordinates specialist AI agents to help improve the resume.
             </p>
 
+            <ul class="mini-stats mini-stats-3" aria-label="Project in numbers">
+              <li><strong data-count="7">7</strong><span>specialist agents</span></li>
+              <li><strong data-count="21">21</strong><span>agent tools</span></li>
+              <li><strong data-count="228">228</strong><span>automated tests</span></li>
+            </ul>
+
             <ul class="feature-list">
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i>An explainable, weighted rule-based scoring engine, plus a Groq-powered AI review of job relevance, experience, projects and resume clarity</li>
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i>PDF text extraction, section and skill detection, and evidence-based skill matching</li>
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i>Job-description analysis that produces a tailored professional summary</li>
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i>Learning recommendations for missing skills and general resume-quality checks</li>
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i>User authentication and a dashboard with searchable analysis history</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>Explainable scoring:</strong> a weighted, rule-based engine with evidence-based skill credit, combined with a Groq LLM review of relevance, experience and projects. AI output is validated against the resume text.</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>LangGraph career agent:</strong> a planner selects among 7 specialist agents, each a Groq function-calling loop over 21 tools wrapping the scoring engines, with per-user memory and a saved execution trace</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>Guided improvement:</strong> AI rewrite suggestions with guard rails, learning roadmaps for missing skills and resume quality checks</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>Full-stack app:</strong> user authentication and a dashboard with searchable analysis history</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i>Covered by <strong>228 automated tests</strong></li>
             </ul>
 
             <ul class="tech-tags" aria-label="Technologies used">
-              <li>Python</li><li>Flask</li><li>MySQL</li><li>Groq API</li><li>PyMuPDF</li>
-              <li>spaCy</li><li>scikit-learn</li><li>HTML/CSS/JavaScript</li>
+              <li>Python</li><li>Flask</li><li>MySQL</li><li>Groq API</li><li>LangGraph</li>
+              <li>Function Calling</li><li>PyMuPDF</li><li>HTML/CSS/JavaScript</li>
             </ul>
 
             <div class="project-links">
@@ -372,13 +377,14 @@
           </div>
 
           <div class="project-visual" aria-hidden="true">
-            <p class="visual-label">Analysis pipeline</p>
+            <p class="visual-label"><span class="live-dot"></span> Analysis &amp; agent pipeline</p>
             <ol class="pipeline">
               <li><i class="fa-solid fa-file-pdf"></i><span>Resume PDF</span><small>PyMuPDF extraction</small></li>
-              <li><i class="fa-solid fa-layer-group"></i><span>Section &amp; Skill Detection</span><small>spaCy · scikit-learn</small></li>
-              <li><i class="fa-solid fa-scale-balanced"></i><span>Weighted Rule-Based Score</span><small>explainable ATS score</small></li>
-              <li><i class="fa-solid fa-robot"></i><span>Groq AI Review</span><small>relevance · experience · clarity</small></li>
-              <li><i class="fa-solid fa-chart-simple"></i><span>Report &amp; History</span><small>Flask · MySQL dashboard</small></li>
+              <li><i class="fa-solid fa-layer-group"></i><span>Skill &amp; Keyword Evidence</span><small>matched · missing skills</small></li>
+              <li><i class="fa-solid fa-scale-balanced"></i><span>Explainable ATS Score</span><small>weighted rule-based engine</small></li>
+              <li><i class="fa-solid fa-robot"></i><span>Groq AI Review</span><small>validated against resume text</small></li>
+              <li><i class="fa-solid fa-sitemap"></i><span>LangGraph Career Agent</span><small>planner → 7 agents · 21 tools</small></li>
+              <li><i class="fa-solid fa-route"></i><span>Rewrites &amp; Roadmaps</span><small>guard rails · saved history</small></li>
             </ol>
           </div>
         </article>
@@ -392,22 +398,30 @@
             </div>
             <h3 class="project-title">MiniDBMS: Relational Database Engine in C++17</h3>
             <p class="project-desc">
-              A relational database engine built from scratch, without MySQL or SQLite. It includes an SQL lexer and
-              recursive-descent parser, a query executor, a rule-based query planner with <code>EXPLAIN</code>, and
-              persistent 4&nbsp;KB page storage with an LRU buffer cache.
+              A relational DBMS built from scratch using only the C++ standard library, without MySQL or SQLite. It has
+              an SQL lexer, a recursive-descent parser and AST, a query executor, and slotted-page heap files on a
+              4&nbsp;KB pager with an LRU buffer cache.
             </p>
 
+            <ul class="mini-stats" aria-label="Project in numbers">
+              <li><strong data-count="2000" data-prefix="~" data-suffix="&times;">~2,000&times;</strong><span>faster lookups</span></li>
+              <li><strong data-count="135">135</strong><span>C++ tests</span></li>
+              <li><strong data-count="4">4</strong><span>join algorithms</span></li>
+              <li><strong data-count="4" data-suffix=" KB">4 KB</strong><span>pages</span></li>
+            </ul>
+
             <ul class="feature-list">
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i>Disk-based B+ tree indexes with node splits, borrow/merge, range scans and page reuse. Indexed lookups ran <strong>about 2,000&times; faster</strong> than full table scans on 100,000 rows (tree height 3).</li>
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i>Multiple databases (<code>CREATE</code>/<code>USE</code>/<code>DROP DATABASE</code>), <code>INSERT</code>/<code>SELECT</code>/<code>UPDATE</code>/<code>DELETE</code>, and persistence across restarts</li>
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i><code>PRIMARY KEY</code>, <code>UNIQUE</code> and <code>NOT NULL</code> constraints, and aggregate functions</li>
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>MiniDB Studio</strong>: a browser SQL dashboard on a C++ HTTP/JSON API, secured with session tokens, Host/Origin checks and CSP</li>
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i>Verified by <strong>58 unit/integration tests</strong> and a headless-Chrome end-to-end test suite</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>B+ tree indexes:</strong> disk-based, with node splits, borrow/merge, range scans and free-page reuse. Indexed point lookups ran <strong>about 2,000&times; faster</strong> than full table scans on 100,000 rows.</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>Cost-based query planner:</strong> chooses between nested-loop, hash, sort-merge and index nested-loop joins</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>Transactions:</strong> write-ahead logging, crash recovery, table locking and deadlock detection</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>Rich SQL:</strong> JOINs, subqueries, CTEs, window functions, views and foreign keys</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>Interfaces:</strong> a CLI and <strong>MiniDB Studio</strong>, a browser dashboard on a secured C++ HTTP/JSON API</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i>Verified by <strong>135 C++ tests</strong>, headless-Chrome end-to-end tests and benchmarks</li>
             </ul>
 
             <ul class="tech-tags" aria-label="Technologies used">
-              <li>C++17</li><li>CMake</li><li>SQL</li><li>B+ Trees</li><li>File I/O</li>
-              <li>HTTP/JSON</li><li>JavaScript</li><li>Git</li>
+              <li>C++17</li><li>CMake</li><li>SQL</li><li>B+ Trees</li><li>Write-Ahead Logging</li>
+              <li>File I/O</li><li>HTTP/JSON</li><li>JavaScript</li>
             </ul>
 
             <div class="project-links">
@@ -418,13 +432,14 @@
           </div>
 
           <div class="project-visual" aria-hidden="true">
-            <p class="visual-label">Engine architecture</p>
+            <p class="visual-label"><span class="live-dot"></span> Engine architecture</p>
             <ol class="pipeline">
-              <li><i class="fa-solid fa-keyboard"></i><span>SQL Lexer &amp; Parser</span><small>recursive descent</small></li>
-              <li><i class="fa-solid fa-diagram-project"></i><span>Rule-Based Planner</span><small>EXPLAIN support</small></li>
-              <li><i class="fa-solid fa-gears"></i><span>Query Executor</span><small>CRUD · constraints · aggregates</small></li>
+              <li><i class="fa-solid fa-keyboard"></i><span>SQL Lexer &amp; Parser</span><small>recursive descent · AST</small></li>
+              <li><i class="fa-solid fa-diagram-project"></i><span>Cost-Based Planner</span><small>4 join algorithms</small></li>
+              <li><i class="fa-solid fa-gears"></i><span>Query Executor</span><small>JOINs · CTEs · window functions</small></li>
+              <li><i class="fa-solid fa-shield-halved"></i><span>Transactions &amp; WAL</span><small>crash recovery · deadlock detection</small></li>
               <li><i class="fa-solid fa-sitemap"></i><span>B+ Tree Indexes</span><small>splits · merges · range scans</small></li>
-              <li><i class="fa-solid fa-hard-drive"></i><span>LRU Buffer Cache</span><small>4 KB persistent pages</small></li>
+              <li><i class="fa-solid fa-hard-drive"></i><span>LRU Buffer Cache</span><small>4 KB slotted pages</small></li>
             </ol>
           </div>
         </article>
@@ -503,10 +518,10 @@
 
           <article class="achieve-card reveal">
             <div class="achieve-icon"><i class="fa-solid fa-rocket" aria-hidden="true"></i></div>
-            <h3>Systems &amp; AI Projects</h3>
+            <h3>Three Tested Projects</h3>
             <p>
-              Built software projects in multi-agent AI research (ResearchPilot), C++ database internals (MiniDBMS)
-              and AI-powered resume analysis (ATS Resume Analyzer).
+              Built three tested projects spanning C++ database internals (MiniDBMS), multi-agent LLM systems
+              (ResearchPilot) and AI resume analysis (Agentic AI Resume Analyzer).
             </p>
           </article>
 

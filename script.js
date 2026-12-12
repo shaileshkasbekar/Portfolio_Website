@@ -10,11 +10,9 @@ const PROFILE_LINKS = {
   leetcode: "https://leetcode.com/u/shailesh888/",
   gfg: "https://www.geeksforgeeks.org/profile/shaileshka40b9?tab=activity",
   hackerrank: "",    // optional: HackerRank profile URL
-  researchpilotRepo: "",  // GitHub repo URL of ResearchPilot
+  researchpilotRepo: "https://github.com/shaileshkasbekar/Research_Pilot",
   atsRepo: "https://github.com/shaileshkasbekar/ATS-Resume-Analyzer",
-  // Repo is private for now. Once it's public, paste the URL below:
-  // https://github.com/shaileshkasbekar/MiniDBMS
-  minidbmsRepo: ""
+  minidbmsRepo: "https://github.com/shaileshkasbekar/MiniDBMS"
 };
 
 (function () {
