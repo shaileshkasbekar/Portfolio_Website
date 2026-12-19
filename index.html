@@ -129,7 +129,7 @@
 
       <div class="container">
         <ul class="stats reveal">
-          <li class="spotlight"><span class="stat-num" data-count="6">6</span><span class="stat-label">AI agents orchestrated with LangGraph in ResearchPilot</span></li>
+          <li class="spotlight"><span class="stat-num" data-count="7">7</span><span class="stat-label">AI agents orchestrated with LangGraph in ResearchPilot</span></li>
           <li class="spotlight"><span class="stat-num" data-count="2000" data-prefix="~" data-suffix="&times;">~2,000&times;</span><span class="stat-label">faster indexed lookups vs. full scans (100K rows)</span></li>
           <li class="spotlight"><span class="stat-num" data-count="135">135</span><span class="stat-label">C++ tests in MiniDBMS</span></li>
           <li class="spotlight"><span class="stat-num" data-count="300" data-suffix="+">300+</span><span class="stat-label">DSA problems solved</span></li>
@@ -247,7 +247,7 @@
           <article class="skill-card reveal">
             <div class="skill-head"><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i><h3>Developer Tools</h3></div>
             <ul class="chips">
-              <li>Git</li><li>GitHub</li><li>Docker</li><li>VS Code</li><li>CMake</li><li>AWS (Basics)</li>
+              <li>Git</li><li>GitHub</li><li>GitHub Actions</li><li>Docker</li><li>pytest</li><li>Render</li><li>VS Code</li><li>CMake</li><li>AWS (Basics)</li>
             </ul>
           </article>
 
@@ -282,33 +282,37 @@
             </div>
             <h3 class="project-title">ResearchPilot: Autonomous AI Research Agent</h3>
             <p class="project-desc">
-              Turns a research question into a cited report. Six AI agents plan the research, search the web, extract
-              claims, check each claim against other sources, analyse agreements and contradictions, and write a report
-              with clickable citations, downloadable as PDF or Markdown. Every claim is linked to a passage that was
-              actually retrieved, or it is clearly marked unverified. The model's confidence is never treated as evidence.
+              Turns a research question into a cited report. Seven AI agents plan the research, search the web, extract
+              claims, check each claim against other sources, analyse agreements and contradictions, review the evidence
+              from several perspectives, and write a report with clickable citations, downloadable as PDF, Word or
+              Markdown. Every claim is linked to a passage that was actually retrieved, or it is clearly marked
+              unverified. The model's confidence is never treated as evidence.
             </p>
 
             <ul class="mini-stats" aria-label="Project in numbers">
-              <li><strong data-count="6">6</strong><span>AI agents</span></li>
-              <li><strong data-count="9">9</strong><span>graph nodes</span></li>
-              <li><strong data-count="27">27</strong><span>offline tests</span></li>
+              <li><strong data-count="7">7</strong><span>AI agents</span></li>
+              <li><strong data-count="10">10</strong><span>graph nodes</span></li>
+              <li><strong data-count="76">76</strong><span>automated tests</span></li>
               <li><strong data-count="3">3</strong><span>depth presets</span></li>
             </ul>
 
             <ul class="feature-list">
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>LangGraph orchestration:</strong> 6 agents across 9 nodes sharing one state, with conditional loops for query refinement and gap search, each capped by a depth preset so every run finishes</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>LangGraph orchestration:</strong> 7 agents across 10 nodes sharing one state, with conditional loops for query refinement and gap search, each capped by a depth preset so every run finishes</li>
               <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>Evidence-based verification:</strong> every claim needs a verbatim quote that is checked against the source. ChromaDB retrieves passages from other sources, the LLM only labels them, and code decides whether a claim is supported, contradicted or unverified.</li>
               <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>No fabricated citations:</strong> a validator checks every <code>[n]</code>, the reference list is built from collected sources rather than LLM text, and uncited paragraphs are flagged</li>
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>Prompt-injection defences:</strong> web text is sanitized and marked as untrusted, and every output is checked against a schema and an ID whitelist</li>
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>Human in the loop:</strong> optional plan approval that survives server restarts. Runs execute in the background (thread pool or Celery + Redis) with live progress, cancellation and resumable state.</li>
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>Full stack:</strong> a React + Tailwind dashboard, FastAPI REST API with JWT auth, versioned reports, daily usage limits, and Docker Compose with MySQL, Redis, Celery and nginx</li>
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>Tested and measured:</strong> 27 offline tests with a fake LLM and fake search, plus an evaluation harness for verification accuracy, citation correctness and contradiction precision and recall</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>More sources:</strong> upload your own PDF, Word, text or Markdown files, and optionally search arXiv, PubMed and Semantic Scholar</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>Work with reports:</strong> ask questions about a finished report (answers cite only its own evidence), run follow-up research, compare report versions, explore a knowledge graph of claims and sources, and schedule automatic refreshes</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>Prompt-injection defences:</strong> web text and uploads are sanitized and marked as untrusted, and every output is checked against a schema and an ID whitelist</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>Human in the loop:</strong> optional plan approval that survives server restarts. Runs execute in the background (thread pool or Celery + Redis) and stream live progress over Server-Sent Events, with cancellation and resumable state.</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>Full stack:</strong> a React + Tailwind dashboard, FastAPI REST API with JWT auth, Alembic migrations, versioned reports, read-only share links, and Docker Compose with MySQL, Redis, Celery and nginx</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>Tested and measured:</strong> 54 backend tests, 17 frontend unit tests (Vitest) and 5 browser tests (Playwright) in a GitHub Actions pipeline, plus an evaluation harness for verification accuracy and citation correctness</li>
             </ul>
 
             <ul class="tech-tags" aria-label="Technologies used">
               <li>Python</li><li>FastAPI</li><li>LangGraph</li><li>LangChain</li><li>Groq (gpt-oss)</li>
-              <li>ChromaDB</li><li>Tavily</li><li>Trafilatura</li><li>MySQL</li><li>SQLAlchemy</li>
+              <li>ChromaDB</li><li>Tavily</li><li>Trafilatura</li><li>MySQL</li><li>SQLAlchemy</li><li>Alembic</li>
               <li>Celery</li><li>Redis</li><li>React</li><li>Tailwind CSS</li><li>Docker</li><li>ReportLab</li><li>JWT</li>
+              <li>Vitest</li><li>Playwright</li><li>GitHub Actions</li>
             </ul>
 
             <div class="project-links">
@@ -332,7 +336,8 @@
               <li><i class="fa-solid fa-quote-left"></i><span>Information Extraction</span><small>claims with verbatim quotes</small></li>
               <li><i class="fa-solid fa-shield-halved"></i><span>Fact Verification</span><small>ChromaDB RAG · ↺ gap search</small></li>
               <li><i class="fa-solid fa-scale-balanced"></i><span>Research Analyst</span><small>agreements · contradictions</small></li>
-              <li><i class="fa-solid fa-file-lines"></i><span>Report Generation</span><small>cited · validated · PDF / MD</small></li>
+              <li><i class="fa-solid fa-eye"></i><span>Perspective Analyst</span><small>technical · business · ethical · critical</small></li>
+              <li><i class="fa-solid fa-file-lines"></i><span>Report Generation</span><small>cited · validated · PDF / DOCX / MD</small></li>
             </ol>
             <ul class="verdicts">
               <li><span class="v-dot v-sup"></span>Supported</li>
@@ -354,27 +359,29 @@
             <h3 class="project-title">Agentic AI Resume Analyzer: ATS Scoring and Career Agent</h3>
             <p class="project-desc">
               A Flask and MySQL web app that scores resumes (parsed with PyMuPDF) against job roles or a pasted job
-              description. It shows matched and missing skills, keyword evidence and an explainable score, and a
-              LangGraph career agent coordinates specialist AI agents to help improve the resume.
+              description. It shows the resume line that proves each required skill, explains every point of the
+              score, and a LangGraph career agent coordinates specialist AI agents to help improve the resume.
+              Deployed for free on Render.
             </p>
 
             <ul class="mini-stats mini-stats-3" aria-label="Project in numbers">
               <li><strong data-count="7">7</strong><span>specialist agents</span></li>
               <li><strong data-count="21">21</strong><span>agent tools</span></li>
-              <li><strong data-count="228">228</strong><span>automated tests</span></li>
+              <li><strong data-count="277">277</strong><span>automated tests</span></li>
             </ul>
 
             <ul class="feature-list">
               <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>Explainable scoring:</strong> a weighted, rule-based engine with evidence-based skill credit, combined with a Groq LLM review of relevance, experience and projects. AI output is validated against the resume text.</li>
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>LangGraph career agent:</strong> a planner selects among 7 specialist agents, each a Groq function-calling loop over 21 tools wrapping the scoring engines, with per-user memory and a saved execution trace</li>
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>Guided improvement:</strong> AI rewrite suggestions with guard rails, learning roadmaps for missing skills and resume quality checks</li>
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>Full-stack app:</strong> user authentication and a dashboard with searchable analysis history</li>
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i>Covered by <strong>228 automated tests</strong></li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>LangGraph career agent:</strong> a planner selects among 7 specialist agents, each a Groq function-calling loop over 21 tools wrapping the tested scoring engines, with per-user memory and a saved execution trace</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>Resume builder:</strong> fill a resume by typing or by <strong>voice input</strong>, with a live preview and PDF or Word export. AI writing help cannot invent numbers or claims you didn't make.</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>Career tools:</strong> job discovery, mock interviews, learning roadmaps for missing skills, resume quality checks and searchable analysis history</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i><strong>Secure accounts:</strong> CSRF protection, rate limiting, strong password rules and one-time email password-reset links</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i>Covered by <strong>277 automated tests</strong></li>
             </ul>
 
             <ul class="tech-tags" aria-label="Technologies used">
-              <li>Python</li><li>Flask</li><li>MySQL</li><li>Groq API</li><li>LangGraph</li>
-              <li>Function Calling</li><li>PyMuPDF</li><li>HTML/CSS/JavaScript</li>
+              <li>Python</li><li>Flask</li><li>MySQL (TiDB Cloud)</li><li>Groq API</li><li>LangGraph</li>
+              <li>Function Calling</li><li>PyMuPDF</li><li>pytest</li><li>Render</li><li>HTML/CSS/JavaScript</li>
             </ul>
 
             <div class="project-links">
@@ -398,7 +405,7 @@
               <li><i class="fa-solid fa-scale-balanced"></i><span>Explainable ATS Score</span><small>weighted rule-based engine</small></li>
               <li><i class="fa-solid fa-robot"></i><span>Groq AI Review</span><small>validated against resume text</small></li>
               <li><i class="fa-solid fa-sitemap"></i><span>LangGraph Career Agent</span><small>planner → 7 agents · 21 tools</small></li>
-              <li><i class="fa-solid fa-route"></i><span>Rewrites &amp; Roadmaps</span><small>guard rails · saved history</small></li>
+              <li><i class="fa-solid fa-route"></i><span>Builder &amp; Career Tools</span><small>voice input · PDF / Word · roadmaps</small></li>
             </ol>
           </div>
         </article>
