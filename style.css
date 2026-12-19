@@ -904,6 +904,12 @@ code {
 @keyframes spin-border { to { --angle: 360deg; } }
 
 .badge-new { color: var(--accent-3); background: rgba(52, 211, 153, 0.08); border-color: rgba(52, 211, 153, 0.3); }
+.badge-live { color: #f0abfc; background: rgba(240, 171, 252, 0.08); border-color: rgba(240, 171, 252, 0.3); }
+.badge-live .live-dot { margin-right: 0; background: #f0abfc; vertical-align: 0; }
+
+.project-links { flex-wrap: wrap; }
+.demo-note { margin-top: 0.7rem; font-size: 0.8rem; color: var(--text-dim); }
+.demo-note i { margin-right: 0.3rem; }
 
 .mini-stats {
   display: grid;

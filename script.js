@@ -11,7 +11,9 @@ const PROFILE_LINKS = {
   gfg: "https://www.geeksforgeeks.org/profile/shaileshka40b9?tab=activity",
   hackerrank: "",    // optional: HackerRank profile URL
   researchpilotRepo: "https://github.com/shaileshkasbekar/Research_Pilot",
+  researchpilotDemo: "https://researchpilot-ekoh.onrender.com",
   atsRepo: "https://github.com/shaileshkasbekar/ATS-Resume-Analyzer",
+  atsDemo: "https://ats-resume-analyzer-fn3a.onrender.com",
   minidbmsRepo: "https://github.com/shaileshkasbekar/MiniDBMS"
 };
 
@@ -25,6 +27,10 @@ const PROFILE_LINKS = {
       el.href = url;
       el.hidden = false;
     }
+  });
+  // Badges and notes that should only appear when a given link is set
+  document.querySelectorAll("[data-show-if]").forEach(function (el) {
+    if (/^https:\/\//i.test((PROFILE_LINKS[el.dataset.showIf] || "").trim())) el.hidden = false;
   });
 
   /* ---------- Footer year ---------- */
